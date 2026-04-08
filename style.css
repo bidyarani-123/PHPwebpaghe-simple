@@ -1,0 +1,158 @@
+/* --- Base Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+h2 {
+    color: #34495e;
+    border-bottom: 2px solid #e0e6ed;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+/* --- Bio Box --- */
+.bio-box {
+    background: #e8f4fd;
+    padding: 20px 25px;
+    border-left: 6px solid #3498db;
+    border-radius: 4px 8px 8px 4px;
+    margin-bottom: 35px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.bio-box p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+/* --- Navigation --- */
+nav {
+    background: #3498db;
+    padding: 12px;
+    text-align: center;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* --- Program Links (The New Grid Style) --- */
+ul.links {
+    list-style-type: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px; 
+}
+
+ul.links li {
+    margin: 0; 
+}
+
+ul.links a {
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.05em;
+    padding: 16px 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e6ed;
+    transition: all 0.3s ease; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+ul.links a:hover {
+    background-color: #3498db;
+    color: #ffffff;
+    transform: translateY(-4px); 
+    box-shadow: 0 8px 15px rgba(52, 152, 219, 0.3);
+    border-color: #3498db;
+}
+
+/* --- Forms & Inputs --- */
+input[type="number"], input[type="text"] {
+    padding: 12px;
+    width: calc(100% - 26px);
+    margin: 10px 0 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #27ae60;
+}
+
+/* --- Results & Explanations --- */
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    background: #d4edda;
+    border-left: 5px solid #28a745;
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #155724;
+    border-radius: 0 6px 6px 0;
+}
+
+.explanation {
+    margin-top: 30px;
+    font-size: 1em;
+    color: #444;
+    background: #fdfefe;
+    padding: 20px;
+    border: 1px dashed #bdc3c7;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+.explanation h3 {
+    margin-top: 0;
+    color: #2c3e50;
+    font-size: 1.2em;
+}
